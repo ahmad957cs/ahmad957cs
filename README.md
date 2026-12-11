@@ -109,102 +109,93 @@ I enjoy the full journey — from understanding a problem and training a model, 
 ## 🌟 Featured Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-
-### LectureLens
-
-**Problem:** Lecture materials are hard to search, connect and revise from.
-
-**What it does:** Local-first NLP platform that turns lecture materials into a searchable learning workspace, with concept extraction, hybrid lexical + semantic search, source-grounded assessments and a knowledge-gap dashboard.
-
-**Stack:** `Python` · `Flask` · `React` · `TypeScript` · `Tailwind CSS` · `SQLite`
-
-**Status:** Shipped — runs locally
-
-🔗 [Repository](https://github.com/ahmad957cs/LectureLens)
-
-    </td>
-    <td width="50%" valign="top">
-
-### SuthraVerify-AI
-
-**Problem:** Waste-collection tasks can be marked complete without proof that the waste was actually collected.
-
-**What it does:** Civic-tech verification platform combining citizen confirmation, supporting evidence, location and temporal signals, transparent trust scoring, neighbourhood insights and AI-assisted image analysis.
-
-**Stack:** `Python` · `Streamlit` · `Streamlit-Folium`
-
-**Status:** MVP — demonstration-scale data
-
-🔗 [Repository](https://github.com/ahmad957cs/SuthraVerify-AI)
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### SmogNet — Pakistan Air Quality Platform
-
-**Problem:** Pollution spikes across Pakistani cities go undetected, and alerts are hard for citizens to act on.
-
-**What it does:** Environmental intelligence platform detecting air-quality anomalies, classifying their sources with chemical fingerprinting, and generating AI-powered public-health alerts for Lahore, Karachi, Faisalabad and Islamabad.
-
-**Stack:** `Python` · `Flask` · `Isolation Forest`
-
-**Status:** Hackathon project
-
-🔗 [Repository](https://github.com/ahmad957cs/Pakistan-Air-Quality-Intelligent-Plateform)
-
-    </td>
-    <td width="50%" valign="top">
-
-### ComplyFlow AI
-
-**Problem:** Compliance decisions are slow and manual, with policy analysis and risk assessment done by hand.
-
-**What it does:** Multi-agent compliance copilot: policy ingestion and retrieval, risk scoring and a final approve / flag / escalate decision, with a full audit trail.
-
-**Stack:** `Python` · `Streamlit` · `Qdrant` · `LlamaIndex` · `Hugging Face`
-
-**Status:** Shipped
-
-🔗 [Repository](https://github.com/ahmad957cs/Ai-Compliance-Decision-System)
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### Multilingual AI Health Assistant
-
-**Problem:** Health guidance is rarely accessible in Urdu and Roman Urdu.
-
-**What it does:** AI health assistant in English, Urdu and Roman Urdu, with symptom analysis, a medicine database, PDF reports and text-to-speech. Built as a hackathon team project.
-
-**Stack:** `Python` · `Flask` · `Groq / LLaMA` · `JavaScript`
-
-**Status:** Hackathon project
-
-🔗 [Repository](https://github.com/ahmad957cs/Multilingual-AI-Health-Assistant)
-
-    </td>
-    <td width="50%" valign="top">
-
-### AI Travel Planner
-
-**Problem:** Planning a trip means juggling itineraries, budgets and live travel information in different places.
-
-**What it does:** Full-stack travel planner generating personalised itineraries, budget analyses and tips, with a graph-based traveller profile and live flight / hotel data.
-
-**Stack:** `Python` · `Flask` · `Groq / LLaMA` · `NetworkX` · `Tavily` · `Booking.com API`
-
-**Status:** Shipped
-
-🔗 [Repository](https://github.com/ahmad957cs/Ai-Travel_planner)
-
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>LectureLens</h3>
+<p><img src="https://img.shields.io/badge/Shipped-22C55E?style=flat-square" alt="Status: Shipped"></p>
+<p><strong>Problem:</strong> Lecture materials are hard to search, connect and revise from.</p>
+<p>Local-first NLP platform that turns lecture materials into a searchable learning workspace, with concept extraction, hybrid lexical + semantic search, source-grounded assessments and a knowledge-gap dashboard.</p>
+<p><strong>Stack:</strong><br>
+<img src="https://img.shields.io/badge/Python-0B1020?style=flat-square&logo=python&logoColor=22D3EE" alt="Python">
+<img src="https://img.shields.io/badge/Flask-0B1020?style=flat-square&logo=flask&logoColor=F8FAFC" alt="Flask">
+<img src="https://img.shields.io/badge/React-0B1020?style=flat-square&logo=react&logoColor=22D3EE" alt="React">
+<img src="https://img.shields.io/badge/TypeScript-0B1020?style=flat-square&logo=typescript&logoColor=3B82F6" alt="TypeScript">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0B1020?style=flat-square&logo=tailwindcss&logoColor=22D3EE" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/SQLite-0B1020?style=flat-square&logo=sqlite&logoColor=F8FAFC" alt="SQLite">
+</p>
+<p><a href="https://github.com/ahmad957cs/LectureLens">View Repository →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>SuthraVerify-AI</h3>
+<p><img src="https://img.shields.io/badge/MVP-F59E0B?style=flat-square" alt="Status: MVP"></p>
+<p><strong>Problem:</strong> Waste-collection tasks can be marked complete without proof that the waste was actually collected.</p>
+<p>Civic-tech verification platform combining citizen confirmation, supporting evidence, location and temporal signals, transparent trust scoring, neighbourhood insights and AI-assisted image analysis.</p>
+<p><strong>Stack:</strong><br>
+<img src="https://img.shields.io/badge/Python-0B1020?style=flat-square&logo=python&logoColor=22D3EE" alt="Python">
+<img src="https://img.shields.io/badge/Streamlit-0B1020?style=flat-square&logo=streamlit&logoColor=3B82F6" alt="Streamlit">
+<img src="https://img.shields.io/badge/Streamlit--Folium-0B1020?style=flat-square&logo=streamlit&logoColor=8B5CF6" alt="Streamlit-Folium">
+</p>
+<p><a href="https://github.com/ahmad957cs/SuthraVerify-AI">View Repository →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>SmogNet — Pakistan Air Quality Platform</h3>
+<p><img src="https://img.shields.io/badge/Hackathon-3B82F6?style=flat-square" alt="Status: Hackathon"></p>
+<p><strong>Problem:</strong> Pollution spikes across Pakistani cities go undetected, and alerts are hard for citizens to act on.</p>
+<p>Environmental intelligence platform detecting air-quality anomalies, classifying their sources with chemical fingerprinting, and generating AI-powered public-health alerts for Lahore, Karachi, Faisalabad and Islamabad.</p>
+<p><strong>Stack:</strong><br>
+<img src="https://img.shields.io/badge/Python-0B1020?style=flat-square&logo=python&logoColor=22D3EE" alt="Python">
+<img src="https://img.shields.io/badge/Flask-0B1020?style=flat-square&logo=flask&logoColor=F8FAFC" alt="Flask">
+<img src="https://img.shields.io/badge/Isolation%20Forest-0B1020?style=flat-square&logo=scikitlearn&logoColor=3B82F6" alt="Isolation Forest">
+</p>
+<p><a href="https://github.com/ahmad957cs/Pakistan-Air-Quality-Intelligent-Plateform">View Repository →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>ComplyFlow AI</h3>
+<p><img src="https://img.shields.io/badge/Shipped-22C55E?style=flat-square" alt="Status: Shipped"></p>
+<p><strong>Problem:</strong> Compliance decisions are slow and manual, with policy analysis and risk assessment done by hand.</p>
+<p>Multi-agent compliance copilot: policy ingestion and retrieval, risk scoring and a final approve / flag / escalate decision, with a full audit trail.</p>
+<p><strong>Stack:</strong><br>
+<img src="https://img.shields.io/badge/Python-0B1020?style=flat-square&logo=python&logoColor=22D3EE" alt="Python">
+<img src="https://img.shields.io/badge/Streamlit-0B1020?style=flat-square&logo=streamlit&logoColor=3B82F6" alt="Streamlit">
+<img src="https://img.shields.io/badge/Qdrant-0B1020?style=flat-square&logo=qdrant&logoColor=8B5CF6" alt="Qdrant">
+<img src="https://img.shields.io/badge/LlamaIndex-0B1020?style=flat-square&logo=llamaindex&logoColor=F8FAFC" alt="LlamaIndex">
+<img src="https://img.shields.io/badge/Hugging%20Face-0B1020?style=flat-square&logo=huggingface&logoColor=22D3EE" alt="Hugging Face">
+</p>
+<p><a href="https://github.com/ahmad957cs/Ai-Compliance-Decision-System">View Repository →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Multilingual AI Health Assistant</h3>
+<p><img src="https://img.shields.io/badge/Hackathon-3B82F6?style=flat-square" alt="Status: Hackathon"></p>
+<p><strong>Problem:</strong> Health guidance is rarely accessible in Urdu and Roman Urdu.</p>
+<p>AI health assistant in English, Urdu and Roman Urdu, with symptom analysis, a medicine database, PDF reports and text-to-speech. Built as a hackathon team project.</p>
+<p><strong>Stack:</strong><br>
+<img src="https://img.shields.io/badge/Python-0B1020?style=flat-square&logo=python&logoColor=22D3EE" alt="Python">
+<img src="https://img.shields.io/badge/Flask-0B1020?style=flat-square&logo=flask&logoColor=F8FAFC" alt="Flask">
+<img src="https://img.shields.io/badge/Groq%20%2F%20LLaMA-0B1020?style=flat-square&logo=groq&logoColor=3B82F6" alt="Groq / LLaMA">
+<img src="https://img.shields.io/badge/JavaScript-0B1020?style=flat-square&logo=javascript&logoColor=8B5CF6" alt="JavaScript">
+</p>
+<p><a href="https://github.com/ahmad957cs/Multilingual-AI-Health-Assistant">View Repository →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>AI Travel Planner</h3>
+<p><img src="https://img.shields.io/badge/Shipped-22C55E?style=flat-square" alt="Status: Shipped"></p>
+<p><strong>Problem:</strong> Planning a trip means juggling itineraries, budgets and live travel information in different places.</p>
+<p>Full-stack travel planner generating personalised itineraries, budget analyses and tips, with a graph-based traveller profile and live flight / hotel data.</p>
+<p><strong>Stack:</strong><br>
+<img src="https://img.shields.io/badge/Python-0B1020?style=flat-square&logo=python&logoColor=22D3EE" alt="Python">
+<img src="https://img.shields.io/badge/Flask-0B1020?style=flat-square&logo=flask&logoColor=F8FAFC" alt="Flask">
+<img src="https://img.shields.io/badge/Groq%20%2F%20LLaMA-0B1020?style=flat-square&logo=groq&logoColor=3B82F6" alt="Groq / LLaMA">
+<img src="https://img.shields.io/badge/NetworkX-0B1020?style=flat-square&logo=networkx&logoColor=8B5CF6" alt="NetworkX">
+<img src="https://img.shields.io/badge/Tavily-0B1020?style=flat-square&logo=tavily&logoColor=F8FAFC" alt="Tavily">
+<img src="https://img.shields.io/badge/Booking.com%20API-0B1020?style=flat-square&logo=bookingdotcom&logoColor=22D3EE" alt="Booking.com API">
+</p>
+<p><a href="https://github.com/ahmad957cs/Ai-Travel_planner">View Repository →</a></p>
+</td>
+</tr>
 </table>
 
 <!-- Aura — personal agentic voice assistant: no repository was found under ahmad957cs, so no card was added. Add it once a repository link is confirmed. -->

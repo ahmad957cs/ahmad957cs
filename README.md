@@ -132,10 +132,10 @@ I enjoy the full journey — from understanding a problem and training a model, 
 
 ![GitHub contribution streak for ahmad957cs](https://streak-stats.demolab.com/?user=ahmad957cs&theme=dark&background=0B1020&ring=22D3EE&fire=3B82F6&currStreakNum=F8FAFC&sideNums=94A3B8&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&hide_border=true)
 
-![GitHub statistics for ahmad957cs](https://github-readme-stats.vercel.app/api?username=ahmad957cs&show_icons=true&theme=dark&bg_color=0B1020&title_color=22D3EE&text_color=F8FAFC&icon_color=3B82F6&border_color=111827)
-![Most used languages for ahmad957cs](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmad957cs&layout=compact&bg_color=0B1020&title_color=22D3EE&text_color=F8FAFC&border_color=111827&langs_count=8)
+![GitHub statistics for ahmad957cs](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmad957cs&theme=github_dark)
+![Most used languages for ahmad957cs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahmad957cs&theme=github_dark)
 
-![GitHub contribution activity graph for ahmad957cs](https://github-readme-activity-graph.vercel.app/graph?username=ahmad957cs&theme=github-dark&bg_color=0B1020&color=94A3B8&line=22D3EE&point=8B5CF6&area=true&hide_border=true)
+![GitHub contribution chart for ahmad957cs](https://ghchart.rshah.org/22D3EE/ahmad957cs)
 
 </div>
 

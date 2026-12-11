@@ -46,69 +46,168 @@ I enjoy the full journey — from understanding a problem and training a model, 
 
 ## 🛠️ Technical Expertise
 
-### Programming
+### A · Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-0B1020?style=for-the-badge&logo=python&logoColor=22D3EE)
-![SQL](https://img.shields.io/badge/SQL-0B1020?style=for-the-badge&logo=mysql&logoColor=3B82F6)
-![C](https://img.shields.io/badge/C-0B1020?style=for-the-badge&logo=c&logoColor=F8FAFC)
-![C++](https://img.shields.io/badge/C++-0B1020?style=for-the-badge&logo=cplusplus&logoColor=8B5CF6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1020?style=for-the-badge&logo=javascript&logoColor=3B82F6)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B1020?style=for-the-badge&logo=typescript&logoColor=8B5CF6)
+![SQL](https://img.shields.io/badge/SQL-0B1020?style=for-the-badge&logo=mysql&logoColor=F8FAFC)
+![C/C++](https://img.shields.io/badge/C%2FC++-0B1020?style=for-the-badge&logo=cplusplus&logoColor=22D3EE)
 
-### AI & Machine Learning
+### B · AI & Machine Learning
 
-![PyTorch](https://img.shields.io/badge/PyTorch-0B1020?style=for-the-badge&logo=pytorch&logoColor=22D3EE)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0B1020?style=for-the-badge&logo=tensorflow&logoColor=3B82F6)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0B1020?style=for-the-badge&logo=scikitlearn&logoColor=F8FAFC)
-![NumPy](https://img.shields.io/badge/NumPy-0B1020?style=for-the-badge&logo=numpy&logoColor=22D3EE)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0B1020?style=for-the-badge&logo=scikitlearn&logoColor=22D3EE)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-0B1020?style=for-the-badge&logo=tensorflow&logoColor=3B82F6)
+![PyTorch](https://img.shields.io/badge/PyTorch-0B1020?style=for-the-badge&logo=pytorch&logoColor=8B5CF6)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0B1020?style=for-the-badge&logo=tensorflow&logoColor=F8FAFC)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0B1020?style=for-the-badge&logo=scikitlearn&logoColor=22D3EE)
+![NumPy](https://img.shields.io/badge/NumPy-0B1020?style=for-the-badge&logo=numpy&logoColor=3B82F6)
 ![Pandas](https://img.shields.io/badge/Pandas-0B1020?style=for-the-badge&logo=pandas&logoColor=8B5CF6)
 
-### Backend
+### C · NLP & Intelligent Systems
 
-![Python](https://img.shields.io/badge/Python-0B1020?style=for-the-badge&logo=python&logoColor=22D3EE)
-![Flask](https://img.shields.io/badge/Flask-0B1020?style=for-the-badge&logo=flask&logoColor=F8FAFC)
-![FastAPI](https://img.shields.io/badge/FastAPI-0B1020?style=for-the-badge&logo=fastapi&logoColor=22D3EE)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-0B1020?style=for-the-badge&logo=fastapi&logoColor=3B82F6)
+![Natural Language Processing](https://img.shields.io/badge/Natural%20Language%20Processing-0B1020?style=for-the-badge&logo=openai&logoColor=22D3EE)
+![Large Language Models](https://img.shields.io/badge/Large%20Language%20Models-0B1020?style=for-the-badge&logo=openai&logoColor=3B82F6)
+![Retrieval-Augmented Generation](https://img.shields.io/badge/Retrieval--Augmented%20Generation-0B1020?style=for-the-badge&logo=qdrant&logoColor=8B5CF6)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-0B1020?style=for-the-badge&logo=openai&logoColor=F8FAFC)
+![Multimodal AI](https://img.shields.io/badge/Multimodal%20AI-0B1020?style=for-the-badge&logo=openai&logoColor=22D3EE)
+![AI Application Development](https://img.shields.io/badge/AI%20Application%20Development-0B1020?style=for-the-badge&logo=streamlit&logoColor=3B82F6)
 
-### Frontend
+### D · Computer Vision
+
+![Image Processing](https://img.shields.io/badge/Image%20Processing-0B1020?style=for-the-badge&logo=opencv&logoColor=22D3EE)
+![Image Classification](https://img.shields.io/badge/Image%20Classification-0B1020?style=for-the-badge&logo=opencv&logoColor=3B82F6)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-0B1020?style=for-the-badge&logo=opencv&logoColor=8B5CF6)
+![Deep Learning-based Vision](https://img.shields.io/badge/Deep%20Learning--based%20Vision-0B1020?style=for-the-badge&logo=tensorflow&logoColor=F8FAFC)
+
+### E · Backend Engineering
+
+![Flask](https://img.shields.io/badge/Flask-0B1020?style=for-the-badge&logo=flask&logoColor=22D3EE)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B1020?style=for-the-badge&logo=fastapi&logoColor=3B82F6)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0B1020?style=for-the-badge&logo=fastapi&logoColor=8B5CF6)
+![SQLite](https://img.shields.io/badge/SQLite-0B1020?style=for-the-badge&logo=sqlite&logoColor=F8FAFC)
+
+### F · Frontend Engineering
 
 ![React](https://img.shields.io/badge/React-0B1020?style=for-the-badge&logo=react&logoColor=22D3EE)
-![TypeScript](https://img.shields.io/badge/TypeScript-0B1020?style=for-the-badge&logo=typescript&logoColor=3B82F6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1020?style=for-the-badge&logo=javascript&logoColor=F8FAFC)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0B1020?style=for-the-badge&logo=tailwindcss&logoColor=22D3EE)
+![HTML5](https://img.shields.io/badge/HTML5-0B1020?style=for-the-badge&logo=html5&logoColor=3B82F6)
+![CSS3](https://img.shields.io/badge/CSS3-0B1020?style=for-the-badge&logo=css3&logoColor=8B5CF6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0B1020?style=for-the-badge&logo=tailwindcss&logoColor=F8FAFC)
 
-### AI Development
-
-![Groq](https://img.shields.io/badge/Groq-0B1020?style=for-the-badge&logo=groq&logoColor=22D3EE)
-![NLP](https://img.shields.io/badge/NLP-0B1020?style=for-the-badge&logo=openai&logoColor=3B82F6)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-0B1020?style=for-the-badge&logo=tensorflow&logoColor=8B5CF6)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0B1020?style=for-the-badge&logo=scikitlearn&logoColor=F8FAFC)
-
-*Groq / LLaMA, Flask, FastAPI, React and TypeScript are used in the projects below. OpenAI APIs, PyTorch and TensorFlow are part of my ongoing AI learning and experimentation.*
-
-### Tools
+### G · Tools & Development
 
 ![Git](https://img.shields.io/badge/Git-0B1020?style=for-the-badge&logo=git&logoColor=22D3EE)
-![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=F8FAFC)
-![Kaggle](https://img.shields.io/badge/Kaggle-0B1020?style=for-the-badge&logo=kaggle&logoColor=3B82F6)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-0B1020?style=for-the-badge&logo=googlecolab&logoColor=8B5CF6)
+![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=3B82F6)
+![VS Code](https://img.shields.io/badge/VS%20Code-0B1020?style=for-the-badge&logo=visualstudiocode&logoColor=8B5CF6)
+![Kaggle](https://img.shields.io/badge/Kaggle-0B1020?style=for-the-badge&logo=kaggle&logoColor=F8FAFC)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-0B1020?style=for-the-badge&logo=googlecolab&logoColor=22D3EE)
+
+*Audit note — hands-on in shipped projects: Python, JavaScript, TypeScript, SQL / SQLite, Flask, FastAPI, REST APIs, React, Tailwind CSS, Scikit-learn, NumPy, Pandas, Groq / LLaMA, NLP, retrieval-augmented generation and multi-agent systems. Applied in internship tasks: OpenCV / YOLO object detection and PyTorch embeddings. Learning and research: TensorFlow, multimodal AI and deep-learning-based image classification.*
 
 ---
 
 ## 🌟 Featured Projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**LectureLens**](https://github.com/ahmad957cs/LectureLens) | Local-first NLP platform that turns lecture materials into a searchable learning workspace, with concept extraction, hybrid lexical + semantic search, source-grounded assessments and a knowledge-gap dashboard. | Python, Flask, React, TypeScript, Tailwind CSS, SQLite |
-| [**Multilingual AI Health Assistant**](https://github.com/ahmad957cs/Multilingual-AI-Health-Assistant) | AI health assistant in English, Urdu and Roman Urdu, with symptom analysis, a medicine database, PDF reports and text-to-speech. Built as a hackathon project. | Python, Flask, Groq / LLaMA, JavaScript |
-| [**AI Travel Planner**](https://github.com/ahmad957cs/Ai-Travel_planner) | Full-stack travel planner that generates personalised itineraries, budget analyses and tips, with a graph-based traveller profile and live flight / hotel data. | Python, Flask, Groq / LLaMA, NetworkX, Tavily, Booking.com API |
-| [**Factory Guardian**](https://github.com/ahmad957cs/Factory_Guardian) | Smart factory monitoring system with risk and alert agents, real-time insights, anomaly detection and automated alerts. | Python, FastAPI, Mistral AI |
-| [**ComplyFlow AI**](https://github.com/ahmad957cs/Ai-Compliance-Decision-System) | Multi-agent compliance copilot: policy retrieval, risk scoring and a final approve / flag / escalate decision, with an audit trail. | Python, Streamlit, Qdrant, LlamaIndex, Hugging Face embeddings |
-| [**SmartBillCalc**](https://github.com/ahmad957cs/Autobill) | Flask backend for automated bill / receipt processing: OCR extraction, bill calculation and JWT-authenticated APIs. Repository name is `Autobill`. | Python, Flask, Tesseract OCR, JWT |
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-### More projects
+### LectureLens
 
-- [**Resume Analyzer**](https://github.com/ahmad957cs/Resume-analyzer) — Streamlit app that analyses PDF / DOCX resumes with spaCy NLP, scores resume quality and predicts suitable job roles.
-- [**AirSense-AI**](https://github.com/ahmad957cs/AirSense-AI) — 72-hour PM2.5 forecasting and air-quality intelligence platform, with a live Streamlit demo.
-- [**Heart Disease Prediction System**](https://github.com/ahmad957cs/heart-disease-prediction-system) — End-to-end ML system with preprocessing, PCA, model training / evaluation and Flask deployment.
+**Problem:** Lecture materials are hard to search, connect and revise from.
+
+**What it does:** Local-first NLP platform that turns lecture materials into a searchable learning workspace, with concept extraction, hybrid lexical + semantic search, source-grounded assessments and a knowledge-gap dashboard.
+
+**Stack:** `Python` · `Flask` · `React` · `TypeScript` · `Tailwind CSS` · `SQLite`
+
+**Status:** Shipped — runs locally
+
+🔗 [Repository](https://github.com/ahmad957cs/LectureLens)
+
+    </td>
+    <td width="50%" valign="top">
+
+### SuthraVerify-AI
+
+**Problem:** Waste-collection tasks can be marked complete without proof that the waste was actually collected.
+
+**What it does:** Civic-tech verification platform combining citizen confirmation, supporting evidence, location and temporal signals, transparent trust scoring, neighbourhood insights and AI-assisted image analysis.
+
+**Stack:** `Python` · `Streamlit` · `Streamlit-Folium`
+
+**Status:** MVP — demonstration-scale data
+
+🔗 [Repository](https://github.com/ahmad957cs/SuthraVerify-AI)
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### SmogNet — Pakistan Air Quality Platform
+
+**Problem:** Pollution spikes across Pakistani cities go undetected, and alerts are hard for citizens to act on.
+
+**What it does:** Environmental intelligence platform detecting air-quality anomalies, classifying their sources with chemical fingerprinting, and generating AI-powered public-health alerts for Lahore, Karachi, Faisalabad and Islamabad.
+
+**Stack:** `Python` · `Flask` · `Isolation Forest`
+
+**Status:** Hackathon project
+
+🔗 [Repository](https://github.com/ahmad957cs/Pakistan-Air-Quality-Intelligent-Plateform)
+
+    </td>
+    <td width="50%" valign="top">
+
+### ComplyFlow AI
+
+**Problem:** Compliance decisions are slow and manual, with policy analysis and risk assessment done by hand.
+
+**What it does:** Multi-agent compliance copilot: policy ingestion and retrieval, risk scoring and a final approve / flag / escalate decision, with a full audit trail.
+
+**Stack:** `Python` · `Streamlit` · `Qdrant` · `LlamaIndex` · `Hugging Face`
+
+**Status:** Shipped
+
+🔗 [Repository](https://github.com/ahmad957cs/Ai-Compliance-Decision-System)
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### Multilingual AI Health Assistant
+
+**Problem:** Health guidance is rarely accessible in Urdu and Roman Urdu.
+
+**What it does:** AI health assistant in English, Urdu and Roman Urdu, with symptom analysis, a medicine database, PDF reports and text-to-speech. Built as a hackathon team project.
+
+**Stack:** `Python` · `Flask` · `Groq / LLaMA` · `JavaScript`
+
+**Status:** Hackathon project
+
+🔗 [Repository](https://github.com/ahmad957cs/Multilingual-AI-Health-Assistant)
+
+    </td>
+    <td width="50%" valign="top">
+
+### AI Travel Planner
+
+**Problem:** Planning a trip means juggling itineraries, budgets and live travel information in different places.
+
+**What it does:** Full-stack travel planner generating personalised itineraries, budget analyses and tips, with a graph-based traveller profile and live flight / hotel data.
+
+**Stack:** `Python` · `Flask` · `Groq / LLaMA` · `NetworkX` · `Tavily` · `Booking.com API`
+
+**Status:** Shipped
+
+🔗 [Repository](https://github.com/ahmad957cs/Ai-Travel_planner)
+
+    </td>
+  </tr>
+</table>
+
+<!-- Aura — personal agentic voice assistant: no repository was found under ahmad957cs, so no card was added. Add it once a repository link is confirmed. -->
 
 ---
 

@@ -46,63 +46,72 @@ I enjoy the full journey — from understanding a problem and training a model, 
 
 ## 🛠️ Technical Expertise
 
-### A · Programming Languages
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>Programming Languages</h4>
+<p>
+<img src="https://img.shields.io/badge/Python-0B1020?style=flat-square&logo=python&logoColor=22D3EE" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-0B1020?style=flat-square&logo=javascript&logoColor=3B82F6" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-0B1020?style=flat-square&logo=typescript&logoColor=8B5CF6" alt="TypeScript">
+<img src="https://img.shields.io/badge/SQL-0B1020?style=flat-square&logo=mysql&logoColor=F8FAFC" alt="SQL">
+<img src="https://img.shields.io/badge/C%2FC%2B%2B-0B1020?style=flat-square&logo=cplusplus&logoColor=22D3EE" alt="C/C++">
+</p>
+<h4>AI &amp; Machine Learning</h4>
+<p>
+<img src="https://img.shields.io/badge/Machine%20Learning-0B1020?style=flat-square&logo=scikitlearn&logoColor=22D3EE" alt="Machine Learning">
+<img src="https://img.shields.io/badge/Deep%20Learning-0B1020?style=flat-square&logo=tensorflow&logoColor=3B82F6" alt="Deep Learning">
+<img src="https://img.shields.io/badge/PyTorch-0B1020?style=flat-square&logo=pytorch&logoColor=8B5CF6" alt="PyTorch">
+<img src="https://img.shields.io/badge/TensorFlow-0B1020?style=flat-square&logo=tensorflow&logoColor=F8FAFC" alt="TensorFlow">
+<img src="https://img.shields.io/badge/Scikit-learn-0B1020?style=flat-square&logo=scikitlearn&logoColor=22D3EE" alt="Scikit-learn">
+<img src="https://img.shields.io/badge/NumPy-0B1020?style=flat-square&logo=numpy&logoColor=3B82F6" alt="NumPy">
+<img src="https://img.shields.io/badge/Pandas-0B1020?style=flat-square&logo=pandas&logoColor=8B5CF6" alt="Pandas">
+</p>
+<h4>NLP &amp; Intelligent Systems</h4>
+<p>
+<img src="https://img.shields.io/badge/Natural%20Language%20Processing-0B1020?style=flat-square&logo=openai&logoColor=22D3EE" alt="Natural Language Processing">
+<img src="https://img.shields.io/badge/Large%20Language%20Models-0B1020?style=flat-square&logo=openai&logoColor=3B82F6" alt="Large Language Models">
+<img src="https://img.shields.io/badge/Retrieval-Augmented%20Generation-0B1020?style=flat-square&logo=qdrant&logoColor=8B5CF6" alt="Retrieval-Augmented Generation">
+<img src="https://img.shields.io/badge/Agentic%20AI-0B1020?style=flat-square&logo=openai&logoColor=F8FAFC" alt="Agentic AI">
+<img src="https://img.shields.io/badge/Multimodal%20AI-0B1020?style=flat-square&logo=openai&logoColor=22D3EE" alt="Multimodal AI">
+<img src="https://img.shields.io/badge/AI%20Application%20Development-0B1020?style=flat-square&logo=streamlit&logoColor=3B82F6" alt="AI Application Development">
+</p>
+<h4>Computer Vision</h4>
+<p>
+<img src="https://img.shields.io/badge/Image%20Processing-0B1020?style=flat-square&logo=opencv&logoColor=22D3EE" alt="Image Processing">
+<img src="https://img.shields.io/badge/Image%20Classification-0B1020?style=flat-square&logo=opencv&logoColor=3B82F6" alt="Image Classification">
+<img src="https://img.shields.io/badge/Computer%20Vision-0B1020?style=flat-square&logo=opencv&logoColor=8B5CF6" alt="Computer Vision">
+<img src="https://img.shields.io/badge/Deep%20Learning-based%20Vision-0B1020?style=flat-square&logo=tensorflow&logoColor=F8FAFC" alt="Deep Learning-based Vision">
+</p>
+</td>
+<td width="50%" valign="top">
+<h4>Backend Development</h4>
+<p>
+<img src="https://img.shields.io/badge/Flask-0B1020?style=flat-square&logo=flask&logoColor=22D3EE" alt="Flask">
+<img src="https://img.shields.io/badge/FastAPI-0B1020?style=flat-square&logo=fastapi&logoColor=3B82F6" alt="FastAPI">
+<img src="https://img.shields.io/badge/REST%20APIs-0B1020?style=flat-square&logo=fastapi&logoColor=8B5CF6" alt="REST APIs">
+<img src="https://img.shields.io/badge/SQLite-0B1020?style=flat-square&logo=sqlite&logoColor=F8FAFC" alt="SQLite">
+</p>
+<h4>Frontend Development</h4>
+<p>
+<img src="https://img.shields.io/badge/React-0B1020?style=flat-square&logo=react&logoColor=22D3EE" alt="React">
+<img src="https://img.shields.io/badge/HTML5-0B1020?style=flat-square&logo=html5&logoColor=3B82F6" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-0B1020?style=flat-square&logo=css3&logoColor=8B5CF6" alt="CSS3">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0B1020?style=flat-square&logo=tailwindcss&logoColor=F8FAFC" alt="Tailwind CSS">
+</p>
+<h4>Tools &amp; Platforms</h4>
+<p>
+<img src="https://img.shields.io/badge/Git-0B1020?style=flat-square&logo=git&logoColor=22D3EE" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-0B1020?style=flat-square&logo=github&logoColor=3B82F6" alt="GitHub">
+<img src="https://img.shields.io/badge/VS%20Code-0B1020?style=flat-square&logo=visualstudiocode&logoColor=8B5CF6" alt="VS Code">
+<img src="https://img.shields.io/badge/Kaggle-0B1020?style=flat-square&logo=kaggle&logoColor=F8FAFC" alt="Kaggle">
+<img src="https://img.shields.io/badge/Google%20Colab-0B1020?style=flat-square&logo=googlecolab&logoColor=22D3EE" alt="Google Colab">
+</p>
+</td>
+</tr>
+</table>
 
-![Python](https://img.shields.io/badge/Python-0B1020?style=for-the-badge&logo=python&logoColor=22D3EE)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1020?style=for-the-badge&logo=javascript&logoColor=3B82F6)
-![TypeScript](https://img.shields.io/badge/TypeScript-0B1020?style=for-the-badge&logo=typescript&logoColor=8B5CF6)
-![SQL](https://img.shields.io/badge/SQL-0B1020?style=for-the-badge&logo=mysql&logoColor=F8FAFC)
-![C/C++](https://img.shields.io/badge/C%2FC++-0B1020?style=for-the-badge&logo=cplusplus&logoColor=22D3EE)
-
-### B · AI & Machine Learning
-
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0B1020?style=for-the-badge&logo=scikitlearn&logoColor=22D3EE)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-0B1020?style=for-the-badge&logo=tensorflow&logoColor=3B82F6)
-![PyTorch](https://img.shields.io/badge/PyTorch-0B1020?style=for-the-badge&logo=pytorch&logoColor=8B5CF6)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0B1020?style=for-the-badge&logo=tensorflow&logoColor=F8FAFC)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0B1020?style=for-the-badge&logo=scikitlearn&logoColor=22D3EE)
-![NumPy](https://img.shields.io/badge/NumPy-0B1020?style=for-the-badge&logo=numpy&logoColor=3B82F6)
-![Pandas](https://img.shields.io/badge/Pandas-0B1020?style=for-the-badge&logo=pandas&logoColor=8B5CF6)
-
-### C · NLP & Intelligent Systems
-
-![Natural Language Processing](https://img.shields.io/badge/Natural%20Language%20Processing-0B1020?style=for-the-badge&logo=openai&logoColor=22D3EE)
-![Large Language Models](https://img.shields.io/badge/Large%20Language%20Models-0B1020?style=for-the-badge&logo=openai&logoColor=3B82F6)
-![Retrieval-Augmented Generation](https://img.shields.io/badge/Retrieval--Augmented%20Generation-0B1020?style=for-the-badge&logo=qdrant&logoColor=8B5CF6)
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-0B1020?style=for-the-badge&logo=openai&logoColor=F8FAFC)
-![Multimodal AI](https://img.shields.io/badge/Multimodal%20AI-0B1020?style=for-the-badge&logo=openai&logoColor=22D3EE)
-![AI Application Development](https://img.shields.io/badge/AI%20Application%20Development-0B1020?style=for-the-badge&logo=streamlit&logoColor=3B82F6)
-
-### D · Computer Vision
-
-![Image Processing](https://img.shields.io/badge/Image%20Processing-0B1020?style=for-the-badge&logo=opencv&logoColor=22D3EE)
-![Image Classification](https://img.shields.io/badge/Image%20Classification-0B1020?style=for-the-badge&logo=opencv&logoColor=3B82F6)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-0B1020?style=for-the-badge&logo=opencv&logoColor=8B5CF6)
-![Deep Learning-based Vision](https://img.shields.io/badge/Deep%20Learning--based%20Vision-0B1020?style=for-the-badge&logo=tensorflow&logoColor=F8FAFC)
-
-### E · Backend Engineering
-
-![Flask](https://img.shields.io/badge/Flask-0B1020?style=for-the-badge&logo=flask&logoColor=22D3EE)
-![FastAPI](https://img.shields.io/badge/FastAPI-0B1020?style=for-the-badge&logo=fastapi&logoColor=3B82F6)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-0B1020?style=for-the-badge&logo=fastapi&logoColor=8B5CF6)
-![SQLite](https://img.shields.io/badge/SQLite-0B1020?style=for-the-badge&logo=sqlite&logoColor=F8FAFC)
-
-### F · Frontend Engineering
-
-![React](https://img.shields.io/badge/React-0B1020?style=for-the-badge&logo=react&logoColor=22D3EE)
-![HTML5](https://img.shields.io/badge/HTML5-0B1020?style=for-the-badge&logo=html5&logoColor=3B82F6)
-![CSS3](https://img.shields.io/badge/CSS3-0B1020?style=for-the-badge&logo=css3&logoColor=8B5CF6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0B1020?style=for-the-badge&logo=tailwindcss&logoColor=F8FAFC)
-
-### G · Tools & Development
-
-![Git](https://img.shields.io/badge/Git-0B1020?style=for-the-badge&logo=git&logoColor=22D3EE)
-![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=3B82F6)
-![VS Code](https://img.shields.io/badge/VS%20Code-0B1020?style=for-the-badge&logo=visualstudiocode&logoColor=8B5CF6)
-![Kaggle](https://img.shields.io/badge/Kaggle-0B1020?style=for-the-badge&logo=kaggle&logoColor=F8FAFC)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-0B1020?style=for-the-badge&logo=googlecolab&logoColor=22D3EE)
-
-*Audit note — hands-on in shipped projects: Python, JavaScript, TypeScript, SQL / SQLite, Flask, FastAPI, REST APIs, React, Tailwind CSS, Scikit-learn, NumPy, Pandas, Groq / LLaMA, NLP, retrieval-augmented generation and multi-agent systems. Applied in internship tasks: OpenCV / YOLO object detection and PyTorch embeddings. Learning and research: TensorFlow, multimodal AI and deep-learning-based image classification.*
+<p><em>Hands-on in shipped projects · Internship-applied: OpenCV / YOLO and PyTorch embeddings · Currently learning: TensorFlow, multimodal AI and vision classification.</em></p>
 
 ---
 

@@ -40,7 +40,7 @@ I enjoy the full journey — from understanding a problem and training a model, 
 | Microsoft Student Ambassador | Microsoft |
 | Ambassador | MindHYVE |
 
-> Experience listed as provided by Ahmad Gul. Roles are not dated here because no dates were verified from the public GitHub profile.
+
 
 ---
 
@@ -114,7 +114,6 @@ I enjoy the full journey — from understanding a problem and training a model, 
 
 ## 🔬 Research Interests
 
-*Ongoing research interests — no publications are claimed here.*
 
 - 🤖 Agentic AI — multi-agent systems and LLM-powered workflows
 - 🧩 Multimodal intelligence — combining text, image and structured data
